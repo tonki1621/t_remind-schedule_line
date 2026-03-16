@@ -1,4 +1,3 @@
 streamlit
-gspread
+requests
 pandas
-oauth2client
